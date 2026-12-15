@@ -7,6 +7,8 @@ if (certPem) {
   tls.setDefaultCACertificates([
     ...tls.getCACertificates("bundled"),
     ...tls.getCACertificates("system"),
+    // NODE_EXTRA_CA_CERTS (e.g. a private CA of the RP under test in a lab or CI)
+    ...tls.getCACertificates("extra"),
     certPem,
   ]);
 }
