@@ -1,5 +1,8 @@
 # IT-Wallet Conformance Tool
 
+> [!WARNING]
+> **This project is no longer under active development.** It is provided as-is: no new features, specification updates, or enhancements are planned. Test suites may not reflect the latest versions of the IT-Wallet technical specifications, so use it at your own discretion.
+
 Tool for the automated conformance testing of services integrating with the [Italian IT Wallet ecosystem](https://italia.github.io/eid-wallet-it-docs/versione-corrente/en). It helps all actors within the ecosystem—including Relying Parties (RPs), Credential Issuers, Authentic Sources, and Certification Bodies—to develop and validate their implementations.
 
 The primary challenge is ensuring that all solutions are correct, up-to-date, and aligned with official Italian and European technical and regulatory standards. This tool automates a comprehensive suite of tests, providing detailed reports that highlight any errors or discrepancies from the technical specifications.
